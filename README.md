@@ -1,105 +1,91 @@
-# Hey, I'm Kyle Blenkinsop
+<div align="center">
 
-**AWS Infrastructure Engineer** | Scotland, UK
+# Kyle Blenkinsop
 
-Building, automating, and scaling cloud infrastructure in financial services.
+### Cloud platform & security engineer
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kyleblenkinsop/)
-[![Website](https://img.shields.io/badge/kyleblenkinsop.com-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://kyleblenkinsop.com)
+Seven years building and securing cloud for regulated banking, from AWS landing zones<br>
+and privileged access to multi-cloud security posture.
 
----
+[![Website](https://img.shields.io/badge/kyleblenkinsop.co.uk-0b0d10?style=flat-square&logo=googlechrome&logoColor=4ee3a1)](https://www.kyleblenkinsop.co.uk/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kyleblenkinsop/)
+![Location](https://img.shields.io/badge/Scotland,_UK-0b0d10?style=flat-square&logo=googlemaps&logoColor=4ee3a1)
 
-## About Me
+</div>
 
-I'm an Infrastructure Engineer at **Lloyds Bank** with 7+ years of experience designing, building, and automating cloud infrastructure. My work spans IaC, CI/CD pipelines, monitoring, and platform reliability across enterprise-scale environments in financial services.
+## About
 
-Most of my professional contributions live on private GitHub Enterprise accounts for **Lloyds Bank** , **Tesco Bank** and **CirrusHQ** — so my public contribution graph doesn't tell the full story. I'm actively building out my public portfolio to better showcase what I work on day to day or what I fine interesting.
+I lead a cloud security posture team in the **Chief Security Office at Lloyds Banking Group**, working across a multi-cloud estate and turning findings into prioritised actions for engineering owners.
 
----
+Before that I spent four years on the AWS platform team behind **Tesco Bank** and **Barclays UK**: landing-zone foundations, locking down privileged access to pass audit, and running compliance and cost programmes. I started out at **CirrusHQ**, an AWS managed service provider.
 
-## Tech Stack
+Most of my day job lives in private enterprise repos, so the contribution graph here only shows what I build in my own time.
 
-#### Cloud Platforms
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white)
+## Projects
 
-*Personal / Homelab:*\
-![Hetzner](https://img.shields.io/badge/Hetzner-D50C2D?style=for-the-badge&logo=hetzner&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=black)
+| Project | What it is | Built with |
+| --- | --- | --- |
+| **[CloudPriceFinder](https://github.com/eSKylezZ/cloudpricefinder.com)** · [live](https://cloudpricefinder.com) | Free cloud instance cost comparison across AWS, Azure, GCP, OCI and more, with on-demand and 1/3-year committed pricing side by side. No ads, no tracking. | Python · provider pricing APIs · Cloudflare Pages |
+| **[DesertStormFix](https://github.com/eSKylezZ/ConflictDesertStormPatch)** | Reverse-engineered patch for the 2002 PC game *Conflict: Desert Storm*: widescreen HUD scaling, DualShock/DualSense support and frame-rate fixes up to 240 fps, loaded as a proxy DLL. | C++ · x86 RE · DLL hooking · CMake |
+| **[Desert Storm Mod Kit](https://github.com/eSKylezZ/ConflictDesertStormModKit)** | Tooling built by decoding the game's undocumented file formats: archive extractor, Blender add-on for models and animations, and a browser-based mission editor. | Python · file-format RE · Blender · glTF |
 
-#### Infrastructure as Code
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
-![AWS CloudFormation](https://img.shields.io/badge/CloudFormation-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
+## Toolkit
 
-#### CI/CD & Tooling
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2671E5?style=for-the-badge&logo=githubactions&logoColor=white)
+**Cloud** &nbsp;
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=FF9900)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 
-#### Languages & Scripting
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+**IaC & CI/CD** &nbsp;
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
+![CloudFormation](https://img.shields.io/badge/CloudFormation-232F3E?style=flat-square&logo=amazonwebservices&logoColor=FF9900)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-#### Monitoring & Observability
-![Amazon CloudWatch](https://img.shields.io/badge/CloudWatch-FF4F8B?style=for-the-badge&logo=amazoncloudwatch&logoColor=white)
-![Datadog](https://img.shields.io/badge/Datadog-632CA6?style=for-the-badge&logo=datadog&logoColor=white)
+**Code** &nbsp;
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E)
 
-#### Databases
-![Postgres](https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![MicrosoftSQLServer](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white)
+**Security & identity** &nbsp;
+![AWS IAM](https://img.shields.io/badge/AWS_IAM-232F3E?style=flat-square&logo=amazonwebservices&logoColor=DD344C)
+![Entra ID](https://img.shields.io/badge/Azure_AD-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![CSPM](https://img.shields.io/badge/CNAPP_/_CSPM-0b0d10?style=flat-square&logo=letsencrypt&logoColor=4ee3a1)
+![Hack The Box](https://img.shields.io/badge/Hack_The_Box-111927?style=flat-square&logo=hackthebox&logoColor=9FEF00)
 
-#### Operating Systems
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-
----
+**AI** &nbsp;
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![MCP](https://img.shields.io/badge/Model_Context_Protocol-0b0d10?style=flat-square&logo=modelcontextprotocol&logoColor=white)
+![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-181717?style=flat-square&logo=githubcopilot&logoColor=white)
 
 ## Certifications
 
-#### Cloud & Infrastructure
-![OCI Foundations Associate](https://img.shields.io/badge/OCI-Foundations_Associate_2024-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-![Azure Fundamentals](https://img.shields.io/badge/Azure-Fundamentals_(AZ--900)-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![FinOps](https://img.shields.io/badge/FinOps-Introduction-00875A?style=for-the-badge&logo=linuxfoundation&logoColor=white)
+| Security & AI | Cloud & infrastructure |
+| --- | --- |
+| Google Cloud Cybersecurity Certificate · 2026 | Linux Foundation: Introduction to Kubernetes (LFS158) · 2026 |
+| Anthropic: Claude Code in Action · 2026 | Oracle OCI 2024 Foundations Associate · 2025 |
+| UN University: Responsible AI in a Global Context · 2026 | Docker Foundations Professional · 2025 |
+| All Tech Is Human: Responsible AI Foundations · 2026 | Canonical Ubuntu Linux Professional · 2025 |
+| | FinOps Foundation: Introduction to FinOps · 2025 |
+| | Microsoft Azure Fundamentals (AZ-900) · 2021 |
 
-#### DevOps & Tools
-![Docker Foundations](https://img.shields.io/badge/Docker-Foundations_Professional-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![GitHub Professional](https://img.shields.io/badge/GitHub-Career_Essentials-181717?style=for-the-badge&logo=github&logoColor=white)
-![Ubuntu Professional](https://img.shields.io/badge/Canonical-Ubuntu_Linux_Professional-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
+<sub>Previously held: AWS Solutions Architect – Associate, AWS Cloud Practitioner, CompTIA A+. Full list on <a href="https://www.linkedin.com/in/kyleblenkinsop/">LinkedIn</a>.</sub>
 
-#### AI & Emerging Tech
-![Responsible AI](https://img.shields.io/badge/All_Tech_Is_Human-Responsible_AI_Foundations-6236FF?style=for-the-badge&logo=openai&logoColor=white)
-![Claude Code](https://img.shields.io/badge/Anthropic-Claude_Code_In_Action-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
-![GenAI Essentials](https://img.shields.io/badge/Microsoft-Generative_AI_Essentials-5E5E5E?style=for-the-badge&logo=microsoft&logoColor=white)
-![Copilot Productivity](https://img.shields.io/badge/Microsoft-Copilot_for_Productivity-5E5E5E?style=for-the-badge&logo=microsoft&logoColor=white)
+## Activity
 
-#### General IT
-![Google IT Support](https://img.shields.io/badge/Google-IT_Support-4285F4?style=for-the-badge&logo=google&logoColor=white)
-![Google CompTIA Dual](https://img.shields.io/badge/Google/CompTIA-Dual_Credential-4285F4?style=for-the-badge&logo=google&logoColor=white)
-![LPI Linux Essentials](https://img.shields.io/badge/LPI-Linux_Essentials-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+<div align="center">
 
-#### Expired
-![AWS Solutions Architect](https://img.shields.io/badge/AWS_Solutions_Architect-Associate_(Expired)-545454?style=for-the-badge&logo=amazon-aws&logoColor=999999)
-![AWS Cloud Practitioner](https://img.shields.io/badge/AWS_Cloud-Practitioner_(Expired)-545454?style=for-the-badge&logo=amazon-aws&logoColor=999999)
-![CompTIA A+](https://img.shields.io/badge/CompTIA-A+_(Expired)-545454?style=for-the-badge&logo=comptia&logoColor=999999)
-![cPanel Professional](https://img.shields.io/badge/cPanel-Professional_(Expired)-545454?style=for-the-badge&logo=cpanel&logoColor=999999)
+<img src="https://streak-stats.demolab.com?user=eSKylezZ&background=0b0d10&ring=4ee3a1&fire=4ee3a1&currStreakNum=e7eaee&sideNums=e7eaee&currStreakLabel=4ee3a1&sideLabels=8b949e&dates=6c7680&stroke=1e242b&hide_border=true" alt="GitHub streak" width="49%" />
+
+</div>
 
 ---
 
-## GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=eSKylezZ&theme=tokyonight&hide_border=true" width="48%" alt="GitHub Streak" />
-</p>
-
----
-
-<p align="center">
-  <i>Most of my work happens behind private enterprise repos — but I'm always building something new.</i>
-</p>
+<div align="center">
+<sub>Happy to talk cloud security, platform engineering or practical AI tooling. The best way to reach me is <a href="https://www.linkedin.com/in/kyleblenkinsop/">LinkedIn</a>.</sub>
+</div>

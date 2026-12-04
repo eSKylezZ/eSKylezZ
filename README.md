@@ -26,8 +26,8 @@ Most of my day job lives in private enterprise repos, so the contribution graph 
 | Project | What it is | Built with |
 | --- | --- | --- |
 | **[CloudPriceFinder](https://github.com/eSKylezZ/cloudpricefinder.com)** · [live](https://cloudpricefinder.com) | Free cloud instance cost comparison across AWS, Azure, GCP, OCI and more, with on-demand and 1/3-year committed pricing side by side. No ads, no tracking. | Python · provider pricing APIs · Cloudflare Pages |
-| **[PivotalFix](https://github.com/eSKylezZ/PivotalFix-ScriptExtender)** | Reverse-engineered patch and script extender for the 2002 PC game *Conflict: Desert Storm*: 16:9 support, DualShock/DualSense controllers, split-screen and frame-rate fixes up to 240 fps, loaded as a proxy DLL. | C++ · x86 RE · DLL hooking · CMake |
-| **[PivotalModKit](https://github.com/eSKylezZ/PivotalModKit)** | Modding tools for *Conflict: Desert Storm* built by decoding its undocumented file formats: archive extractor, Blender import/export for models, characters and animations, plus sound and texture tools. | Python · file-format RE · Blender · glTF |
+| **[PivotalFix](https://github.com/eSKylezZ/PivotalFix-ScriptExtender)** | Reverse-engineered script extender and enhancement patches for six Pivotal Games PC titles (*Conflict: Desert Storm*, *Desert Storm II*, *Vietnam*, *Global Storm*, *Denied Ops* and *The Great Escape*): widescreen, controllers, split-screen, online co-op and mod support, loaded as a proxy DLL. | C++ · x86 RE · DLL hooking · CMake |
+| **[PivotalModKit](https://github.com/eSKylezZ/PivotalModKit)** | Mod tools and a browser-based world editor for the same six games, built by decoding their undocumented file formats: archive extractor, Blender import/export for models, characters and animations, sound tools and a mission editor. | Python · file-format RE · Blender · glTF |
 
 ## Toolkit
 

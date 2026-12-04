@@ -26,8 +26,8 @@ Most of my day job lives in private enterprise repos, so the contribution graph 
 | Project | What it is | Built with |
 | --- | --- | --- |
 | **[CloudPriceFinder](https://github.com/eSKylezZ/cloudpricefinder.com)** · [live](https://cloudpricefinder.com) | Free cloud instance cost comparison across AWS, Azure, GCP, OCI and more, with on-demand and 1/3-year committed pricing side by side. No ads, no tracking. | Python · provider pricing APIs · Cloudflare Pages |
-| **[DesertStormFix](https://github.com/eSKylezZ/ConflictDesertStormPatch)** | Reverse-engineered patch for the 2002 PC game *Conflict: Desert Storm*: widescreen HUD scaling, DualShock/DualSense support and frame-rate fixes up to 240 fps, loaded as a proxy DLL. | C++ · x86 RE · DLL hooking · CMake |
-| **[Desert Storm Mod Kit](https://github.com/eSKylezZ/ConflictDesertStormModKit)** | Tooling built by decoding the game's undocumented file formats: archive extractor, Blender add-on for models and animations, and a browser-based mission editor. | Python · file-format RE · Blender · glTF |
+| **[PivotalFix](https://github.com/eSKylezZ/PivotalFix-ScriptExtender)** | Reverse-engineered patch and script extender for the 2002 PC game *Conflict: Desert Storm*: 16:9 support, DualShock/DualSense controllers, split-screen and frame-rate fixes up to 240 fps, loaded as a proxy DLL. | C++ · x86 RE · DLL hooking · CMake |
+| **[PivotalModKit](https://github.com/eSKylezZ/PivotalModKit)** | Modding tools for *Conflict: Desert Storm* built by decoding its undocumented file formats: archive extractor, Blender import/export for models, characters and animations, plus sound and texture tools. | Python · file-format RE · Blender · glTF |
 
 ## Toolkit
 
